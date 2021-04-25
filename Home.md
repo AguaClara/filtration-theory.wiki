@@ -5,14 +5,11 @@ Understand the physics of filtration and the failure mechanism in Stacked Rapid 
 
 ## Research Advisor
 
-Emily Spiek: eas397@cornell.edu
+Ada Lian: al894@cornell.edu
 
-## Previous Team Members
-Claire Kenwood: cek225@cornell.edu, (630)-441-5136
+## Current Team Members
+Rachel Lai: rml267@cornell.edu
 
-Wenjie Lu: wl424@cornell.edu, (424)-202-2008 
+Dhruv Misra: dm668@cornell.edu
 
-Kelly Ly: kl883@cornell.edu, (786)-543-1742
-
-Valentina Dai: ld466@cornell.edu, (217)-305-0949
-
+Isabelle Breedveld: ikb22@cornell.edu
